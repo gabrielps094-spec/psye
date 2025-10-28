@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nutrição Essencial — Transforme Sua Alimentação</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#219653;--dark:#0f1722;--muted:#6b7280}
+    *{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    body{margin:0;background:#f7faf9;color:#071022;line-height:1.45}
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#fff,#e6f7ef);display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}
+    h1{font-size:28px;margin:6px 0}
+    p.lead{color:var(--muted);margin:0 0 18px}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:26px}
+    .card{background:white;border-radius:16px;padding:22px;box-shadow:0 8px 30px rgba(12,18,24,0.06)}
+
+    .eyebrow{font-weight:700;color:var(--accent);font-size:13px}
+    .price{font-size:32px;font-weight:800;color:var(--accent);margin:6px 0}
+    .cta{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:10px;border:0;background:var(--accent);color:white;font-weight:700;text-decoration:none}
+    .ghost{background:transparent;border:1px solid #e6eef0;color:var(--dark);padding:10px 14px;border-radius:10px;text-decoration:none}
+
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .feature{padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfdfc);border:1px solid #f0f5f3}
+    .feature h4{margin:0 0 8px}
+
+    .chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .chapter{background:#fff;border-radius:10px;padding:14px;border:1px solid #f0f1f4}
+
+    .benefits{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+    .benefit{display:flex;gap:12px;align-items:flex-start}
+    .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:8px}
+
+    footer{margin-top:38px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .features{grid-template-columns:1fr;}
+      .chapters{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NE</div>
+        <div>
+          <div style="font-weight:700">Nutrição Essencial</div>
+          <div style="font-size:13px;color:var(--muted)">Seu Guia para uma Vida Saudável</div>
+        </div>
+      </div>
+      <nav style="display:flex;gap:12px;align-items:center">
+        <a class="ghost" href="#conteudo">Conteúdo</a>
+        <a class="ghost" href="#bonus">Bônus</a>
+        <a class="ghost" href="#faq">FAQ</a>
+        <a class="cta" href="#purchase">Garanta o seu</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <div class="eyebrow">Guia Completo (PDF)</div>
+          <h1>Transforme sua alimentação. Transforme sua vida.</h1>
+          <p class="lead">Aprenda os princípios da nutrição baseada em evidências e implemente hábitos simples que geram energia, foco e bem-estar — sem dietas radicais.</p>
+
+          <div style="display:flex;gap:14px;align-items:center;margin-top:14px">
+            <div>
+              <div class="price">R$ 39,90</div>
+              <div style="font-size:13px;color:var(--muted)">Pagamento seguro • Acesso imediato em PDF</div>
+            </div>
+            <div style="margin-left:auto;display:flex;gap:8px">
+              <a class="cta" href="#purchase">Comprar agora</a>
+              <a class="ghost" href="#amostra">Ver amostra</a>
+            </div>
+          </div>
+
+          <div class="features" style="margin-top:18px">
+            <div class="feature">
+              <strong>Fácil de aplicar</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Passo a passo prático para seu dia a dia.</div>
+            </div>
+            <div class="feature">
+              <strong>Baseado em ciência</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Sem promessas milagrosas. Evidências e estratégias reais.</div>
+            </div>
+            <div class="feature">
+              <strong>Resultados sustentáveis</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Foque em hábitos que duram — não em moda passageira.</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="conteudo" class="card" style="margin-top:16px">
+          <h3>O que você encontrará</h3>
+          <div class="chapters">
+            <div class="chapter">
+              <strong>Capítulo 1</strong>
+              <div style="font-size:14px;color:var(--muted);margin-top:8px">Fundamentos da nutrição: macronutrientes e micronutrientes, explicado de forma prática.</div>
+            </div>
+            <div class="chapter">
+              <strong>Capítulo 2</strong>
+              <div style="font-size:14px;color:var(--muted);margin-top:8px">Carboidratos, proteínas e gorduras: escolhas que energizam.</div>
+            </div>
+            <div class="chapter">
+              <strong>Capítulo 3</strong>
+              <div style="font-size:14px;color:var(--muted);margin-top:8px">Vitaminas e minerais essenciais para bem-estar e performance.</div>
+            </div>
+            <div class="chapter">
+              <strong>Capítulo 4–6</strong>
+              <div style="font-size:14px;color:var(--muted);margin-top:8px">Estilos alimentares, mitos e hábitos sustentáveis para o dia a dia.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3 style="margin-bottom:8px">Quem deve ler este guia?</h3>
+          <div class="benefits">
+            <div class="benefit"><div class="dot"></div><div><strong>Iniciantes</strong> que querem entender o básico sem complicação.</div></div>
+            <div class="benefit"><div class="dot"></div><div><strong>Pessoas ocupadas</strong> que buscam soluções práticas para o dia a dia.</div></div>
+            <div class="benefit"><div class="dot"></div><div><strong>Quem já tentou dietas</strong> e quer resultados sustentáveis com saúde.</div></div>
+          </div>
+        </div>
+
+      </div>
+
+      <aside>
+        <div class="card" style="text-align:center">
+          <img src="https://images.unsplash.com/photo-1543349681-4b5f6c9f9c3a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Prato saudável" style="width:100%;border-radius:10px;display:block;margin-bottom:12px" />
+          <div style="font-weight:700">Guia em PDF — Acesso imediato</div>
+          <div style="color:var(--muted);font-size:13px;margin-top:6px">Baixe, imprima e consulte sempre que quiser.</div>
+
+          <div style="display:flex;gap:8px;justify-content:center;margin-top:14px">
+            <a class="cta" href="#purchase">Comprar R$39,90</a>
+            <a class="ghost" href="#amostra">Amostra grátis</a>
+          </div>
+
+          <div style="margin-top:12px;font-size:13px;color:var(--muted)">Garantia de satisfação: reembolso em 7 dias.</div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h4 style="margin:0 0 8px">Bônus</h4>
+          <div style="color:var(--muted);font-size:13px">Plano semanal de alimentação + Checklist de compras para 4 semanas (PDF).</div>
+        </div>
+
+      </aside>
+    </section>
+
+    <section id="amostra" style="margin-top:26px">
+      <div class="card">
+        <h3>Trecho de Amostra</h3>
+        <p style="color:var(--muted)">"A nutrição vai muito além de contar calorias. Trata-se de fornecer ao corpo os elementos necessários para funcionar adequadamente, impactando também nossa saúde mental e emocional."</p>
+        <p style="font-size:14px;color:var(--muted)"><strong>Dica prática:</strong> Comece adicionando uma fruta por dia — pequenas vitórias constroem hábitos duradouros.</p>
+      </div>
+    </section>
+
+    <section id="faq" style="margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div class="card">
+        <h4>Perguntas Frequentes</h4>
+        <div style="margin-top:8px">
+          <strong>É para iniciantes?</strong>
+          <div style="color:var(--muted);font-size:13px;margin-top:6px">Sim — linguagem simples e aplicável.</div>
+        </div>
+        <div style="margin-top:8px">
+          <strong>Preciso de acompanhamento profissional?</strong>
+          <div style="color:var(--muted);font-size:13px;margin-top:6px">Este guia é educativo. Para condições específicas, consulte um nutricionista.</div>
+        </div>
+      </div>
+      <div class="card">
+        <h4>Garantia e Suporte</h4>
+        <p style="color:var(--muted)">Compra segura, entrega imediata e garantia de satisfação de 7 dias. Suporte por e-mail incluso.</p>
+      </div>
+    </section>
+
+    <section id="purchase" style="margin-top:22px">
+      <div class="card">
+        <h3 style="margin-bottom:8px">Pronto para começar?</h3>
+        <p style="color:var(--muted)">Adquira o PDF e receba também o plano semanal como bônus.</p>
+
+        <!-- KIWIFY / PAGSEGURO / HOTMART: substitua o href pelo link de pagamento -->
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+          <a class="cta" href="https://kiwify.com.br/SEU_PRODUTO_AQUI" target="_blank">Comprar via Kiwify</a>
+          <a class="ghost" href="#" onclick="alert('Link de demonstração — substitua pelo seu link de pagamento')">Instruções de pagamento</a>
+        </div>
+
+        <div style="margin-top:14px;font-size:13px;color:var(--muted)">Após a confirmação, você receberá o link para download automaticamente.</div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="ano"></span> Nutrição Essencial • Conteúdo informativo — não substitui orientação médica.</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
